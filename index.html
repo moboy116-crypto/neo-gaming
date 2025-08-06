@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoGaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            // https://dashboard.emailjs.com/admin/account
+            emailjs.init('YOUR_PUBLIC_KEY');
+        })();
+    </script>
+</head>
+<body>
+    <header>
+        <div class="logo">NeoGaming</div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="search-item">
+                    <button class="search-toggle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+        <div class="search-overlay">
+            <div class="search-container">
+                <input type="text" placeholder="Search games..." class="search-input">
+                <button class="search-close">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div class="search-results"></div>
+            </div>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Welcome to the Future of Gaming</h1>
+                <p class="tagline">Level up your experience with the latest and greatest games.</p>
+                <p class="new-games-info" style="color:#00ff88;font-size:1.1rem;margin-bottom:1.2rem;">New games every month!</p>
+                <a href="#games" class="cta-btn">Explore Games</a>
+            </div>
+        </section>
+        <section class="featured-games" id="games">
+            <h2>Featured Games</h2>
+            <div class="games-grid">
+                <div class="game-card" data-game="gta5">
+                    <div class="game-img"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" alt="GTA 5" /></div>
+                    <h3><span class="title-img-wrap"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png" alt="GTA 5" class="title-img"/></span>GTA V</h3>
+                    <p>Experience the legendary open-world action of Grand Theft Auto V.</p>
+                    <a href="games/gta5.html" class="game-btn view-more">View More</a>
+                </div>
+                <div class="game-card" data-game="gta-san-andreas-remastered">
+                    <div class="game-img"><img src="https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg" alt="GTA San Andreas Remastered" /></div>
+                    <h3><span class="title-img-wrap"><img src="https://upload.wikimedia.org/wikipedia/en/c/c4/GTASABOX.jpg" alt="GTA San Andreas Remastered" class="title-img"/></span>GTA San Andreas Remastered</h3>
+                    <p>The classic returns with remastered graphics and gameplay improvements.</p>
+                    <a href="games/gtasa.html" class="game-btn view-more">View More</a>
+                </div>
+
+                <div class="game-card">
+                    <div class="game-img"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/964440/header.jpg" alt="Cyber Runner" /></div>
+                    <h3><span class="title-img-wrap"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/964440/header.jpg" alt="Cyber Runner" class="title-img"/></span>Cyber Runner</h3>
+                    <p>Dash through neon-lit cities in this fast-paced endless runner.</p>
+                    <a href="#" class="game-btn view-more">View More</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/capsule_616x353.jpg?t=1751447285" alt="Minecraft PhysicX Version" /></div>
+                    <h3><span class="title-img-wrap"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1167630/capsule_616x353.jpg?t=1751447285" alt="Minecraft PhysicX Version" class="title-img"/></span>Minecraft PhysicX Version</h3>
+                    <p>Discover Minecraft with realistic physics! <a href="https://www.youtube.com/@moboy11aviation" target="_blank" style="color:#00f0ff;text-decoration:underline;">Watch on Moboy11</a></p>
+                    <a href="games/minecraft-physicx.html" class="game-btn view-more">View More</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/667870/header.jpg" alt="Galactic Arena" /></div>
+                    <h3><span class="title-img-wrap"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/667870/header.jpg" alt="Galactic Arena" class="title-img"/></span>Galactic Arena</h3>
+                    <p>Battle in space with futuristic weapons and epic arenas.</p>
+                    <a href="#" class="game-btn view-more">View More</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1115050/header.jpg" alt="Pixel Quest" /></div>
+                    <h3><span class="title-img-wrap"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1115050/header.jpg" alt="Pixel Quest" class="title-img"/></span>Pixel Quest</h3>
+                    <p>Embark on a retro adventure with modern twists and challenges.</p>
+                    <a href="#" class="game-btn view-more">View More</a>
+                </div>
+                <div class="game-card">
+                    <div class="game-img"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1466860/header.jpg" alt="Neon Drift" /></div>
+                    <h3><span class="title-img-wrap"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1466860/header.jpg" alt="Neon Drift" class="title-img"/></span>Neon Drift</h3>
+                    <p>Race through glowing tracks and master the art of drifting.</p>
+                    <a href="#" class="game-btn view-more">View More</a>
+                </div>
+            </div>
+        </section>
+        <section class="news-section" id="news">
+            <h2>Latest News</h2>
+            <div class="news-list">
+                <div class="news-item">
+                    <h3>GTA 6 Official Teaser Released!</h3>
+                    <p>Rockstar Games has dropped the first teaser for GTA 6, sending fans into a frenzy. The game is rumored to feature a massive new map and next-gen graphics.</p>
+                </div>
+                <div class="news-item">
+                    <h3>Minecraft Adds Realistic Physics Mod</h3>
+                    <p>The Minecraft community is buzzing about the new PhysicX mod, bringing ultra-realistic block physics to the game.</p>
+                </div>
+                <div class="news-item">
+                    <h3>Moboy11 YouTube Channel Hits 100K Subscribers!</h3>
+                    <p>Congratulations to <a href="https://www.youtube.com/@moboy11aviation" target="_blank" style="color:#00f0ff;text-decoration:underline;">Moboy11</a> for reaching this milestone in gaming content creation.</p>
+                </div>
+            </div>
+    </section>
+    <section class="mods-section" id="mods">
+        <h2>Mods</h2>
+        <div class="mods-list">
+            <div class="mod-card">
+                <h3>GTA 5 Mods</h3>
+                <ul>
+                    <li><a href="#" style="color:#00f0ff;">LSPDFR - Police Roleplay Mod</a></li>
+                    <li><a href="#" style="color:#00ff88;">NaturalVision Evolved - Graphics Overhaul</a></li>
+                    <li><a href="#" style="color:#ff00ff;">OpenIV - Modding Tool</a></li>
+                </ul>
+            </div>
+            <div class="mod-card">
+                <h3>Minecraft Mods</h3>
+                <ul>
+                    <li><a href="#" style="color:#00f0ff;">OptiFine - Performance & Graphics</a></li>
+                    <li><a href="#" style="color:#00ff88;">PhysicX - Realistic Physics</a></li>
+                    <li><a href="#" style="color:#ff00ff;">JourneyMap - Minimap & World Map</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <span>&copy; 2025 NeoGaming. All rights reserved.</span>
+            <div class="social-links">
+                <a href="https://www.youtube.com/@moboy11aviation" title="YouTube" target="_blank">Moboy11 YouTube</a>
+            </div>
+            <div class="contact-info">
+                <span>Contact: <a href="tel:3341756100" style="color:#00ff88;text-decoration:none;">3341756100</a></span>
+            </div>
+        </div>
+    </footer>
+    <!-- Game Details Modal -->
+    <div id="game-modal" class="game-modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-img"><img src="" alt="Game Image" /></div>
+            <h2 class="modal-title"></h2>
+            <p class="modal-desc"></p>
+            <a href="#" class="cta-btn modal-download" target="_blank">Download</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <section class="contact-section" id="contact">
+        <h2>Contact Us</h2>
+        <form class="contact-form" autocomplete="off">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="cta-btn">Send Message</button>
+            <div class="form-success" style="display:none;color:#00ff88;margin-top:1rem;">Thank you! Your message has been sent.</div>
+        </form>
+    </section>
+    <a href="#home" class="float-home visible">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+</body>
+</html>

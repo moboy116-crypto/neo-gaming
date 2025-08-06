@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft PhysicX Version - NeoGaming</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .game-details {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: #181828;
+            border-radius: 18px;
+            box-shadow: 0 0 32px 0 #00f0ff33;
+        }
+        .game-banner {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            box-shadow: 0 0 24px #00f0ff55;
+        }
+        .requirements {
+            background: #12121e;
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin: 1rem 0;
+            border: 1px solid #00f0ff33;
+        }
+        .requirements h3 {
+            color: var(--neon-blue);
+            margin-bottom: 1rem;
+        }
+        .requirements ul {
+            list-style: none;
+            padding: 0;
+        }
+        .requirements li {
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+            padding-left: 1.2rem;
+            position: relative;
+        }
+        .requirements li::before {
+            content: '►';
+            color: var(--neon-purple);
+            position: absolute;
+            left: 0;
+            font-size: 0.8em;
+        }
+        .download-btn {
+            display: inline-block;
+            padding: 1rem 3rem;
+            font-size: 1.2rem;
+            margin-top: 2rem;
+            background: linear-gradient(45deg, var(--neon-blue), var(--neon-purple));
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            text-decoration: none;
+            font-family: var(--font-title);
+            transition: all 0.3s;
+            text-shadow: 0 0 8px rgba(0,0,0,0.5);
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 32px var(--neon-purple);
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            margin: 1rem;
+            color: var(--neon-blue);
+            text-decoration: none;
+            font-family: var(--font-title);
+            transition: all 0.3s;
+        }
+        .back-btn:hover {
+            text-shadow: 0 0 8px var(--neon-blue);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">NeoGaming</div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#games">Games</a></li>
+                <li><a href="../index.html#news">News</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <a href="../index.html" class="back-btn">← Back to Games</a>
+        <a href="../index.html" class="float-home visible"></a>
+        <div class="game-details">
+            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/524220/header.jpg" alt="Minecraft PhysicX" class="game-banner">
+            <h1>Minecraft PhysicX</h1>
+            <p>Experience Minecraft like never before with realistic physics! Build, destroy, and interact with blocks in a whole new way. Watch materials crumble, structures collapse, and fluids flow realistically in this enhanced version.</p>
+            
+            <div class="requirements">
+                <h3>Minimum System Requirements</h3>
+                <ul>
+                    <li>Processor: Quad-core CPU</li>
+                    <li>Memory: 4 GB RAM</li>
+                    <li>Graphics: NVIDIA GTX 1060 (3 GB)</li>
+                    <li>Storage: 4GB available space</li>
+                    <li>OS: Windows 10 64-bit</li>
+                </ul>
+            </div>
+            
+            <div class="requirements">
+                <h3>Recommended System Requirements</h3>
+                <ul>
+                    <li>Processor: Core i7</li>
+                    <li>Memory: 8 GB RAM</li>
+                    <li>Graphics: NVIDIA GTX 1080 (8 GB)</li>
+                    <li>Storage: 4GB available space (SSD recommended)</li>
+                    <li>OS: Windows 10 64-bit</li>
+                </ul>
+            </div>
+            
+            <div style="margin-top: 2rem;">
+                <p>For more information and tutorials, check out <a href="https://www.youtube.com/@moboy11aviation" target="_blank" style="color:#00f0ff;text-decoration:underline;">Moboy11's YouTube Channel</a></p>
+            </div>
+            
+            <a href="#" class="download-btn">Download Now</a>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <span>&copy; 2025 NeoGaming. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>
